@@ -16,15 +16,15 @@
   },
   {
    "n": 12,
-   "length": 522736009,
-   "file": "n12/522736009.detour",
+   "length": 522736008,
+   "file": "n12/522736008.detour",
    "format": "detour",
    "alphabet": "0123456789AB",
-   "sha256": "4e10ef1dc117a2a60572d2b471bf6a66aae225239870094101fa60955331ecb8",
+   "sha256": "1d54071510c7312b116aa6aa4b1be81c29309549dee4e8450a74e4c4afe42834",
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
    "found": "2026-11-28",
-   "method": "W-0226 (522,736,010) taken onto a hybrid base of its own closed trails (Halfar's hyb13 at n = 12, then his word2plan with --rebase), then one fixed-order pass (segins --co-skip)",
-   "record": "https://superpermutations.com/w/W-0226",
+   "method": "W-0226 (522,736,010) taken onto a hybrid base of its own closed trails (Halfar's hyb13 at n = 12, then his word2plan with --rebase), then one fixed-order pass (segins --co-skip); then Halfar's kick.sh (CPU path, 60,000 iterations, T0 1.2, kmax 14, seed 20261128 + 1) and polish.sh on the drift plan",
+   "record": "https://superpermutations.com/w/W-0228",
    "status": "tentative record (checked here, not posted)"
   },
   {
