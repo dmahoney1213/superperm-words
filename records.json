@@ -20,7 +20,7 @@
    "file": "n12/522736007.detour",
    "format": "detour",
    "alphabet": "0123456789AB",
-   "sha256": "5dadfce8c9fe3a5980b4fa95327b191801f4b69b83ece6e31324ab40be4bf4d2",
+   "sha256": "d539361e7af87a9d2bde9d18c44d71f46048e45d636f52ce96049a458597a39f",
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
    "found": "2026-11-28",
    "method": "W-0226 (522,736,010) taken onto a hybrid base of its own closed trails (Halfar's hyb13 at n = 12, then his word2plan with --rebase), then one fixed-order pass (segins --co-skip); then Halfar's kick.sh (CPU path, 60,000 iterations, T0 1.2, kmax 14, seed 20261128 + 1) and polish.sh on the drift plans (kick 1, plan 3)",
