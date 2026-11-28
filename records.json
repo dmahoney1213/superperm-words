@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-27",
+ "as_of": "2026-11-28",
  "words": [
   {
    "n": 9,
@@ -16,21 +16,16 @@
   },
   {
    "n": 12,
-   "length": 522736437,
-   "file": "n12/522736437.detour",
+   "length": 522736009,
+   "file": "n12/522736009.detour",
    "format": "detour",
    "alphabet": "0123456789AB",
-   "sha256": "f04a58762025fda6c043cdcf20508f4e9dd6c089c2aec059c02d238fa8eb8a84",
-   "status": "previous record",
-   "record": "https://superpermutations.com/w/W-0102",
-   "method": "segins_ils kicks (seed 6, kmax 2, 4 cuts) from Halfar's 522,736,440 plan on selection E",
-   "checked": "exact, and no single letter can be deleted",
-   "found": "2026-11-11",
-   "posted": {
-    "venue": "Superpermutation Almanac",
-    "id": "W-0102",
-    "at": "2026-11-11"
-   }
+   "sha256": "4e10ef1dc117a2a60572d2b471bf6a66aae225239870094101fa60955331ecb8",
+   "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
+   "found": "2026-11-28",
+   "method": "W-0226 (522,736,010) taken onto a hybrid base of its own closed trails (Halfar's hyb13 at n = 12, then his word2plan with --rebase), then one fixed-order pass (segins --co-skip)",
+   "record": "https://superpermutations.com/w/W-0226",
+   "status": "tentative record (checked here, not posted)"
   },
   {
    "n": 13,
