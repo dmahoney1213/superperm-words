@@ -7,7 +7,7 @@ Status as of 2026-11-28.
 | n | my best | status | files |
 |---|---|---|---|
 | 9 | 408,700 | not posted: two below W-0202 (408,702), found after [W-0206](https://superpermutations.com/w/W-0206) (408,698); it replaces my seven 408,717s | `n9/408700.detour` |
-| 12 | 522,736,002 | current record ([Almanac W-0234](https://superpermutations.com/w/W-0234)); before it my W-0230 (008), W-0232 (007), W-0233 (006), Nov 28 | `n12/522736002.detour` |
+| 12 | 522,736,000 | tentative record (checked here, not posted); my 522,736,002 is the current record ([Almanac W-0234](https://superpermutations.com/w/W-0234)), after my W-0230, W-0232, W-0233 | `n12/522736000.detour` |
 | 13 | 6,747,801,734 | previous record | `n13/6747801734.detour` |
 | 14 | 93,904,804,289 | previous record | `n14/93904804289.detour` |
 | 15 | 1,401,325,411,389 | tentative record | `n15/1401325411389.uplan.xz` |
