@@ -24,7 +24,7 @@
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
    "found": "2026-11-29",
    "method": "Jaiden Shin's W-0242 (522,735,984) taken onto a hybrid base of its own trails (Halfar's hyb13 at n = 12, his word2plan with --rebase), then Halfar's kick.sh on the CPU (60,000 iterations, T0 1.2, kmax 14, seed 20261129, 2 threads) and polish.sh on the first drift plan of kick 3 (T0 0.9; kicks 1 and 2 gave 522,735,980 and 979)",
-   "status": "not posted (10 above W-0244, 522,735,967, Jaiden Shin, Nov 29 22:06 UTC)"
+   "status": "not posted (above W-0244, 522,735,967, and W-0246, 522,735,940)"
   },
   {
    "n": 12,
