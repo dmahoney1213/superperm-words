@@ -16,14 +16,14 @@
   },
   {
    "n": 12,
-   "length": 522735980,
-   "file": "n12/522735980.detour",
+   "length": 522735979,
+   "file": "n12/522735979.detour",
    "format": "detour",
    "alphabet": "0123456789AB",
-   "sha256": "002cee6d8fead435d9b28c76afd32490bcf2cf0791cf179ce1b5e1467d70bc65",
+   "sha256": "213a2357fdcf7a120f99ae7e825ccd5f630d434859d973bdc15017a7f8bd5101",
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
    "found": "2026-11-29",
-   "method": "Jaiden Shin's W-0242 (522,735,984) taken onto a hybrid base of its own trails (Halfar's hyb13 at n = 12, his word2plan with --rebase), then Halfar's kick.sh on the CPU (60,000 iterations, T0 1.2, kmax 14, seed 20261129, 2 threads) and polish.sh on the first drift plan of kick 1",
+   "method": "Jaiden Shin's W-0242 (522,735,984) taken onto a hybrid base of its own trails (Halfar's hyb13 at n = 12, his word2plan with --rebase), then Halfar's kick.sh on the CPU (60,000 iterations, T0 1.2, kmax 14, seed 20261129, 2 threads) and polish.sh on the second drift plan of kick 2 (kick 1 gave 522,735,980)",
    "status": "tentative record (checked here, not posted)"
   },
   {
