@@ -16,16 +16,16 @@
   },
   {
    "n": 12,
-   "length": 522735996,
-   "file": "n12/522735996.detour",
+   "length": 522735989,
+   "file": "n12/522735989.detour",
    "format": "detour",
    "alphabet": "0123456789AB",
-   "sha256": "78bc8cc4496dd263cf5a38e54c7f12d7449ae25c3e7bbec4a0b648b82ac35e8e",
+   "sha256": "8e165e21a17b0ea0c6a24f09fcc4903b07edaf23ee7bf74795d8bcca8b5985a5",
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
    "found": "2026-11-28",
-   "method": "W-0226 (522,736,010) taken onto a hybrid base of its own closed trails (Halfar's hyb13 at n = 12, then his word2plan with --rebase), then one fixed-order pass (segins --co-skip); then Halfar's kick.sh (CPU path, 60,000 iterations, T0 1.2, kmax 14, seed 20261128 + 1) and polish.sh on the drift plans (kick 9, plan 1)",
-   "record": "https://superpermutations.com/w/W-0234",
-   "status": "tentative record (checked here, not posted); my 522,736,002 is the current record W-0234"
+   "method": "Jaiden Shin's W-0235 (522,735,996) taken onto a hybrid base of its own trails (Halfar's hyb13 at n = 12, his word2plan with --rebase), then Halfar's kick.sh on the CPU (60,000 iterations, T0 1.2, kmax 14, seed 20261201, 2 threads) and polish.sh (--or3 5 --or3-slack 1) on the first drift plan",
+   "record": "https://superpermutations.com/w/W-0235",
+   "status": "tentative record (checked here, not posted); seven below W-0235"
   },
   {
    "n": 13,
