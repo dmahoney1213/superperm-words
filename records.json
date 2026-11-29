@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-28",
+ "as_of": "2026-11-29",
  "words": [
   {
    "n": 9,
@@ -25,7 +25,7 @@
    "found": "2026-11-28",
    "method": "Jaiden Shin's W-0235 (522,735,996) taken onto a hybrid base of its own trails (Halfar's hyb13 at n = 12, his word2plan with --rebase), then Halfar's kick.sh on the CPU (60,000 iterations, T0 1.2, kmax 14, seed 20261201, 2 threads) and polish.sh (--or3 5 --or3-slack 1) on the first drift plan",
    "record": "https://superpermutations.com/w/W-0236",
-   "status": "current record (Almanac W-0236)",
+   "status": "previous record (Almanac W-0236; W-0242, 522,735,984, Jaiden Shin, Nov 29)",
    "posted": "Almanac W-0236, 2026-11-29 03:37 UTC"
   },
   {
