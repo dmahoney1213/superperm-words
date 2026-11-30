@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-28",
+ "as_of": "2026-11-30",
  "words": [
   {
    "n": 9,
@@ -16,17 +16,17 @@
   },
   {
    "n": 12,
-   "length": 522735989,
-   "file": "n12/522735989.detour",
+   "length": 522735932,
+   "file": "n12/522735932.detour",
    "format": "detour",
    "alphabet": "0123456789AB",
-   "sha256": "8e165e21a17b0ea0c6a24f09fcc4903b07edaf23ee7bf74795d8bcca8b5985a5",
+   "sha256": "8143a24a7761e6da0b4e505bca93349a4a1ce45dc2059775711dc4beb9f7063e",
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
-   "found": "2026-11-28",
-   "method": "Jaiden Shin's W-0235 (522,735,996) taken onto a hybrid base of its own trails (Halfar's hyb13 at n = 12, his word2plan with --rebase), then Halfar's kick.sh on the CPU (60,000 iterations, T0 1.2, kmax 14, seed 20261201, 2 threads) and polish.sh (--or3 5 --or3-slack 1) on the first drift plan",
-   "record": "https://superpermutations.com/w/W-0236",
-   "status": "current record (Almanac W-0236)",
-   "posted": "Almanac W-0236, 2026-11-29 03:37 UTC"
+   "found": "2026-11-30",
+   "method": "W-0249 (522,735,937) taken onto a hybrid base of its own trails (Halfar's hyb13 at n = 12, word2plan --rebase); Halfar's kick.sh + polish.sh (seed 200001) to 522,735,933, then an alternating loop of segins --or3, segins --eq and trailsearch_gpu, each round from the best plan so far; --eq gave 932",
+   "record": "https://superpermutations.com/w/W-0252",
+   "status": "current record (Almanac W-0252)",
+   "posted": "Almanac W-0252, 2026-11-30 06:54 UTC"
   },
   {
    "n": 13,
