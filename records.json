@@ -16,17 +16,17 @@
   },
   {
    "n": 12,
-   "length": 522735932,
-   "file": "n12/522735932.detour",
+   "length": 522735895,
+   "file": "n12/522735895.detour",
    "format": "detour",
    "alphabet": "0123456789AB",
-   "sha256": "8143a24a7761e6da0b4e505bca93349a4a1ce45dc2059775711dc4beb9f7063e",
+   "sha256": "a570f5ad585d43c1047c93f98fb9012f6a44bb677bf02900e70ebfdb62e99c30",
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
    "found": "2026-11-30",
-   "method": "W-0249 (522,735,937) taken onto a hybrid base of its own trails (Halfar's hyb13 at n = 12, word2plan --rebase); Halfar's kick.sh + polish.sh (seed 200001) to 522,735,933, then an alternating loop of segins --or3, segins --eq and trailsearch_gpu, each round from the best plan so far; --eq gave 932",
-   "record": "https://superpermutations.com/w/W-0252",
-   "status": "current record (Almanac W-0252)",
-   "posted": "Almanac W-0252, 2026-11-30 06:54 UTC"
+   "method": "Halfar's W-0260 (522,735,899) on a base of its own trails (tools.ownbase, #225: the word's selection read back, detached loops with s and z exchanged, every trail replaced by the word's own closed word, word2plan safe with no open path), then Halfar's segins_ils with kicks up to 3 letters (seeds 71 and 92, 300 s rounds): 897, 896, 895",
+   "record": "https://superpermutations.com/w/W-0262",
+   "status": "current record (Almanac W-0262)",
+   "posted": "Almanac W-0262, 2026-11-30 23:35 UTC"
   },
   {
    "n": 13,
