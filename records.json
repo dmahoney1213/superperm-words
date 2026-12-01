@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "words": [
   {
    "n": 9,
@@ -16,17 +16,17 @@
   },
   {
    "n": 12,
-   "length": 522735895,
-   "file": "n12/522735895.detour",
+   "length": 522735886,
+   "file": "n12/522735886.detour",
    "format": "detour",
    "alphabet": "0123456789AB",
-   "sha256": "a570f5ad585d43c1047c93f98fb9012f6a44bb677bf02900e70ebfdb62e99c30",
+   "sha256": "51d128c79283068dd9a8826c9947dbfddfc01aa65c26e81d1e5ce6cf87dae495",
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
-   "found": "2026-11-30",
-   "method": "Halfar's W-0260 (522,735,899) on a base of its own trails (tools.ownbase, #225: the word's selection read back, detached loops with s and z exchanged, every trail replaced by the word's own closed word, word2plan safe with no open path), then Halfar's segins_ils with kicks up to 3 letters (seeds 71 and 92, 300 s rounds): 897, 896, 895",
-   "record": "https://superpermutations.com/w/W-0262",
-   "status": "current record (Almanac W-0262)",
-   "posted": "Almanac W-0262, 2026-11-30 23:35 UTC"
+   "found": "2026-12-01",
+   "method": "Halfar's W-0260 (522,735,899) on a base of its own trails (tools.ownbase, #225: the word's selection read back, detached loops with s and z exchanged, every trail replaced by the word's own closed word, word2plan safe with no open path), then Halfar's segins_ils with kicks up to 3 letters (seeds 71, 92 and 93, 300 s rounds): 897, 896, 895, then 894 to 886",
+   "record": "https://superpermutations.com/w/W-0264",
+   "status": "current record (Almanac W-0264)",
+   "posted": "Almanac W-0264, 2026-12-01 01:34 UTC"
   },
   {
    "n": 13,
