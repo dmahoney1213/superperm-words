@@ -16,3 +16,8 @@ Status as of 2026-12-01.
 Up to n = 14 every word is in the [Superpermutation Almanac](https://superpermutations.com/)'s Detour format. The words for n = 15 and 16 are too big for that (1.4 TB and 22 TB), so each file is the plan the word is built from. Jakub Halfar's [tools](https://github.com/jhalfar/superpermutations) turn a plan back into its word.
 
 `records.json` lists, for each word, its SHA-256 (for a plan, the SHA-256 of the word it rebuilds to), the checker that passed it, how it was found, and where it was posted.
+
+## License
+
+The words and plans here are released under [CC0 1.0](LICENSE) (public domain dedication).
+The Detour format belongs to the Superpermutation Almanac, and the plan tools to their authors.
