@@ -16,16 +16,16 @@
   },
   {
    "n": 12,
-   "length": 522735883,
-   "file": "n12/522735883.detour",
+   "length": 522735882,
+   "file": "n12/522735882.detour",
    "format": "detour",
    "alphabet": "0123456789AB",
-   "sha256": "de9ceabdc783d482cd5e7aca303ed7850a68ab2957f03320bcaf29484937f7d8",
+   "sha256": "ca983261bf38a2678223ccfd43925ff8d9ea4eb1125c10b4d54022e97a578b67",
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
    "found": "2026-12-06",
-   "method": "Halfar's W-0266 (522,735,884) on a base of its own trails (tools.ownbase, #225), then Halfar's segins_ils with kicks up to 4 letters (seed 302, 6 threads, 300 s rounds): 884 -> 883 in round 4. A different class from Echols's W-0271 at the same length (no walk group written in the dual orientation).",
+   "method": "Halfar's W-0266 (522,735,884) on a base of its own trails (tools.ownbase, #225), then Halfar's segins_ils: kicks up to 4 letters gave 522,735,883 (a different class from Echols's W-0271), kicks up to 5 letters 522,735,882.",
    "record": "https://superpermutations.com/w/W-0271",
-   "status": "ties the current record (Almanac W-0271, William Echols, 522,735,883)",
+   "status": "tentative record (checked here, not posted): one below W-0271 (William Echols, 522,735,883)",
    "posted": "not posted"
   },
   {
