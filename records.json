@@ -16,16 +16,16 @@
   },
   {
    "n": 12,
-   "length": 522735882,
-   "file": "n12/522735882.detour",
+   "length": 522735881,
+   "file": "n12/522735881.detour",
    "format": "detour",
    "alphabet": "0123456789AB",
-   "sha256": "ca983261bf38a2678223ccfd43925ff8d9ea4eb1125c10b4d54022e97a578b67",
+   "sha256": "98d0f78482e27d79d6517435777b962ad912c777cf8126951685b81e2d5afd86",
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
    "found": "2026-12-06",
-   "method": "Halfar's W-0266 (522,735,884) on a base of its own trails (tools.ownbase, #225), then Halfar's segins_ils: kicks up to 4 letters gave 522,735,883 (a different class from Echols's W-0271), kicks up to 5 letters 522,735,882.",
+   "method": "Halfar's W-0266 (522,735,884) on a base of its own trails (tools.ownbase, #225), then Halfar's segins_ils: kicks up to 4 letters gave 522,735,883 (a different class from Echols's W-0271), kicks up to 5 letters 522,735,882 and 522,735,881.",
    "record": "https://superpermutations.com/w/W-0271",
-   "status": "tentative record (checked here, not posted): one below W-0271 (William Echols, 522,735,883)",
+   "status": "tentative record (checked here, not posted): two below W-0271 (William Echols, 522,735,883)",
    "posted": "not posted"
   },
   {
