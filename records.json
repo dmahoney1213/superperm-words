@@ -16,17 +16,17 @@
   },
   {
    "n": 12,
-   "length": 522735886,
-   "file": "n12/522735886.detour",
+   "length": 522735883,
+   "file": "n12/522735883.detour",
    "format": "detour",
    "alphabet": "0123456789AB",
-   "sha256": "51d128c79283068dd9a8826c9947dbfddfc01aa65c26e81d1e5ce6cf87dae495",
+   "sha256": "de9ceabdc783d482cd5e7aca303ed7850a68ab2957f03320bcaf29484937f7d8",
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
-   "found": "2026-12-01",
-   "method": "Halfar's W-0260 (522,735,899) on a base of its own trails (tools.ownbase, #225: the word's selection read back, detached loops with s and z exchanged, every trail replaced by the word's own closed word, word2plan safe with no open path), then Halfar's segins_ils with kicks up to 3 letters (seeds 71, 92 and 93, 300 s rounds): 897, 896, 895, then 894 to 886",
-   "record": "https://superpermutations.com/w/W-0264",
-   "status": "previous record (Almanac W-0264; beaten by Halfar's W-0266, 522,735,884)",
-   "posted": "Almanac W-0264, 2026-12-01 01:34 UTC"
+   "found": "2026-12-06",
+   "method": "Halfar's W-0266 (522,735,884) on a base of its own trails (tools.ownbase, #225), then Halfar's segins_ils with kicks up to 4 letters (seed 302, 6 threads, 300 s rounds): 884 -> 883 in round 4. A different class from Echols's W-0271 at the same length (no walk group written in the dual orientation).",
+   "record": "https://superpermutations.com/w/W-0271",
+   "status": "ties the current record (Almanac W-0271, William Echols, 522,735,883)",
+   "posted": "not posted"
   },
   {
    "n": 13,
