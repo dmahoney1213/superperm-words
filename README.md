@@ -2,7 +2,7 @@
 
 My shortest superpermutations, from my own searches. Where I have several words at my best length that are distinct from every published word, all of them are here.
 
-Status as of 2026-12-01.
+Status as of 2026-12-06.
 
 | n | my best | status | files |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Status as of 2026-12-01.
 | 12 | 522,735,886 | previous record ([Almanac W-0264](https://superpermutations.com/w/W-0264), beaten by Halfar's W-0266, 522,735,884); before it my W-0262 (895), W-0252 (932), W-0236 (989), W-0234 (002) | `n12/522735886.detour` |
 | 13 | 6,747,801,734 | previous record | `n13/6747801734.detour` |
 | 14 | 93,904,804,289 | previous record | `n14/93904804289.detour` |
-| 15 | 1,401,325,411,389 | tentative record | `n15/1401325411389.uplan.xz` |
+| 15 | 1,401,325,411,389 | previous record (beaten by Halfar's 1,401,312,498,364, [Dec 4](https://github.com/jhalfar/superpermutations/tree/ba0feed/words/n15)) | `n15/1401325411389.uplan.xz` |
 | 16 | 22,320,795,905,601 | tentative record | `n16/22320795905601.uplan.xz` |
 
 Up to n = 14 every word is in the [Superpermutation Almanac](https://superpermutations.com/)'s Detour format. The words for n = 15 and 16 are too big for that (1.4 TB and 22 TB), so each file is the plan the word is built from. Jakub Halfar's [tools](https://github.com/jhalfar/superpermutations) turn a plan back into its word.

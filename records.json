@@ -1,96 +1,96 @@
 {
- "as_of": "2026-12-01",
- "words": [
-  {
-   "n": 9,
-   "length": 408700,
-   "file": "n9/408700.detour",
-   "format": "detour",
-   "alphabet": "012345678",
-   "sha256": "c0dc54291b248094e581676b13a40a969aff1cdc39e81dda55792562bec006fb",
-   "checked": "exact: every one of the 362,880 permutations found (bin/check, check_big --deletions: no deletable letter)",
-   "found": "2026-11-27",
-   "method": "W-0202's selection read back from the word; its 8-row change copied into a second of the three symmetric places of W-0192's order-3 selection; W-0202's plan transplanted, then Halfar's segment insertion (--or3 5 --or3-slack 2) and relocation",
-   "record": "https://superpermutations.com/w/W-0206",
-   "status": "not posted: two letters below W-0202 (408,702), found after W-0205 (408,699) and W-0206 (408,698)"
-  },
-  {
-   "n": 12,
-   "length": 522735886,
-   "file": "n12/522735886.detour",
-   "format": "detour",
-   "alphabet": "0123456789AB",
-   "sha256": "51d128c79283068dd9a8826c9947dbfddfc01aa65c26e81d1e5ce6cf87dae495",
-   "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
-   "found": "2026-12-01",
-   "method": "Halfar's W-0260 (522,735,899) on a base of its own trails (tools.ownbase, #225: the word's selection read back, detached loops with s and z exchanged, every trail replaced by the word's own closed word, word2plan safe with no open path), then Halfar's segins_ils with kicks up to 3 letters (seeds 71, 92 and 93, 300 s rounds): 897, 896, 895, then 894 to 886",
-   "record": "https://superpermutations.com/w/W-0264",
-   "status": "previous record (Almanac W-0264; beaten by Halfar's W-0266, 522,735,884)",
-   "posted": "Almanac W-0264, 2026-12-01 01:34 UTC"
-  },
-  {
-   "n": 13,
-   "length": 6747801734,
-   "file": "n13/6747801734.detour",
-   "format": "detour",
-   "plan_sha256": "da5d8043acd6335e6ad4b7727e9ff6a1b3c5485129ce2f74f21841580af56ee4",
-   "status": "previous record",
-   "method": "segins_gpu --or3-eq (seed 11) on a GTX 1080, from my 6,747,801,738 plan",
-   "checked": "exact, and no single letter can be deleted",
-   "found": "2026-11-05",
-   "alphabet": "0123456789ABC",
-   "sha256": "2c879c28feef1ee8d0b860244f74725d940c194c24ff2697b1427b37830e61e9"
-  },
-  {
-   "n": 14,
-   "length": 93904804289,
-   "file": "n14/93904804289.detour",
-   "format": "detour",
-   "plan_sha256": "d33ed73a34fa50857d54b50d71650928d4d4d561c0708eba7891a93e55e59508",
-   "status": "previous record",
-   "method": "Halfar's uopt15 with a move budget, then a merge of 19 independent moves from 17 seeds",
-   "checked": "exact: every one of the 87,178,291,200 permutations found",
-   "found": "2026-11-01",
-   "posted": {
-    "venue": "superpermutators Discord",
-    "at": "2026-11-01"
-   },
-   "alphabet": "0123456789ABCD",
-   "sha256": "fc274579e3dbe6960b91b29eb15e9d55def391a189424ce917a231aaefaef354"
-  },
-  {
-   "n": 15,
-   "length": 1401325411389,
-   "file": "n15/1401325411389.uplan.xz",
-   "format": "N15-UNITPLAN",
-   "plan_sha256": "11fc6ad86fbeddef3d52a5bc37711f2f0b4474da8e3d770a3a9eec51eae9ca30",
-   "word_alphabet": "0123456789ABCDE",
-   "word_sha256": "04bd28b7af468ce9a46269c6b8160cc77484277900730df6a3f1684af6b958ae",
-   "status": "tentative record",
-   "shortest_published": 1401325411491,
-   "method": "Halfar's uopt15 with a move budget, from his 1,401,325,411,491 plan (recipes/n15)",
-   "rebuild": "Halfar's gen16 plan 3 SELECTION PLAN",
-   "checked": "exact twice: an (n-2)!-group streaming checker over the whole word, and Halfar's own core check on a GPU",
-   "found": "2026-11-10"
-  },
-  {
-   "n": 16,
-   "length": 22320795905601,
-   "file": "n16/22320795905601.uplan.xz",
-   "format": "N16-UNITPLAN",
-   "plan_sha256": "5519f9f9b9754a97d4f7330f50c8153cd833bb72d18c4869180d238f832cd9b0",
-   "word_sha256": "b2e40863aebb91fbfb30c6df57ff6103b81e1c1660ad98abdb2e8ec0c352fc6e",
-   "status": "tentative record",
-   "shortest_published": 22320795912621,
-   "method": "Halfar's block lift (blockord, liftB, genBp) re-run from an n=15 plan, openings by DP",
-   "rebuild": "Halfar's genBt plan 4 SELECTION PLAN",
-   "checked": "exact twice: an (n-2)!-group streaming checker over the whole word, and Halfar's own core check on a GPU",
-   "found": "2026-11-10"
+  "as_of": "2026-12-06",
+  "words": [
+    {
+      "n": 9,
+      "length": 408700,
+      "file": "n9/408700.detour",
+      "format": "detour",
+      "alphabet": "012345678",
+      "sha256": "c0dc54291b248094e581676b13a40a969aff1cdc39e81dda55792562bec006fb",
+      "checked": "exact: every one of the 362,880 permutations found (bin/check, check_big --deletions: no deletable letter)",
+      "found": "2026-11-27",
+      "method": "W-0202's selection read back from the word; its 8-row change copied into a second of the three symmetric places of W-0192's order-3 selection; W-0202's plan transplanted, then Halfar's segment insertion (--or3 5 --or3-slack 2) and relocation",
+      "record": "https://superpermutations.com/w/W-0206",
+      "status": "not posted: two letters below W-0202 (408,702), found after W-0205 (408,699) and W-0206 (408,698)"
+    },
+    {
+      "n": 12,
+      "length": 522735886,
+      "file": "n12/522735886.detour",
+      "format": "detour",
+      "alphabet": "0123456789AB",
+      "sha256": "51d128c79283068dd9a8826c9947dbfddfc01aa65c26e81d1e5ce6cf87dae495",
+      "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
+      "found": "2026-12-01",
+      "method": "Halfar's W-0260 (522,735,899) on a base of its own trails (tools.ownbase, #225: the word's selection read back, detached loops with s and z exchanged, every trail replaced by the word's own closed word, word2plan safe with no open path), then Halfar's segins_ils with kicks up to 3 letters (seeds 71, 92 and 93, 300 s rounds): 897, 896, 895, then 894 to 886",
+      "record": "https://superpermutations.com/w/W-0264",
+      "status": "previous record (Almanac W-0264; beaten by Halfar's W-0266, 522,735,884)",
+      "posted": "Almanac W-0264, 2026-12-01 01:34 UTC"
+    },
+    {
+      "n": 13,
+      "length": 6747801734,
+      "file": "n13/6747801734.detour",
+      "format": "detour",
+      "plan_sha256": "da5d8043acd6335e6ad4b7727e9ff6a1b3c5485129ce2f74f21841580af56ee4",
+      "status": "previous record",
+      "method": "segins_gpu --or3-eq (seed 11) on a GTX 1080, from my 6,747,801,738 plan",
+      "checked": "exact, and no single letter can be deleted",
+      "found": "2026-11-05",
+      "alphabet": "0123456789ABC",
+      "sha256": "2c879c28feef1ee8d0b860244f74725d940c194c24ff2697b1427b37830e61e9"
+    },
+    {
+      "n": 14,
+      "length": 93904804289,
+      "file": "n14/93904804289.detour",
+      "format": "detour",
+      "plan_sha256": "d33ed73a34fa50857d54b50d71650928d4d4d561c0708eba7891a93e55e59508",
+      "status": "previous record",
+      "method": "Halfar's uopt15 with a move budget, then a merge of 19 independent moves from 17 seeds",
+      "checked": "exact: every one of the 87,178,291,200 permutations found",
+      "found": "2026-11-01",
+      "posted": {
+        "venue": "superpermutators Discord",
+        "at": "2026-11-01"
+      },
+      "alphabet": "0123456789ABCD",
+      "sha256": "fc274579e3dbe6960b91b29eb15e9d55def391a189424ce917a231aaefaef354"
+    },
+    {
+      "n": 15,
+      "length": 1401325411389,
+      "file": "n15/1401325411389.uplan.xz",
+      "format": "N15-UNITPLAN",
+      "plan_sha256": "11fc6ad86fbeddef3d52a5bc37711f2f0b4474da8e3d770a3a9eec51eae9ca30",
+      "word_alphabet": "0123456789ABCDE",
+      "word_sha256": "04bd28b7af468ce9a46269c6b8160cc77484277900730df6a3f1684af6b958ae",
+      "status": "previous record (beaten by Jakub Halfar's 1,401,312,498,364, Dec 4 2026, jhalfar/superpermutations ba0feed words/n15)",
+      "shortest_published": 1401325411491,
+      "method": "Halfar's uopt15 with a move budget, from his 1,401,325,411,491 plan (recipes/n15)",
+      "rebuild": "Halfar's gen16 plan 3 SELECTION PLAN",
+      "checked": "exact twice: an (n-2)!-group streaming checker over the whole word, and Halfar's own core check on a GPU",
+      "found": "2026-11-10"
+    },
+    {
+      "n": 16,
+      "length": 22320795905601,
+      "file": "n16/22320795905601.uplan.xz",
+      "format": "N16-UNITPLAN",
+      "plan_sha256": "5519f9f9b9754a97d4f7330f50c8153cd833bb72d18c4869180d238f832cd9b0",
+      "word_sha256": "b2e40863aebb91fbfb30c6df57ff6103b81e1c1660ad98abdb2e8ec0c352fc6e",
+      "status": "tentative record",
+      "shortest_published": 22320795912621,
+      "method": "Halfar's block lift (blockord, liftB, genBp) re-run from an n=15 plan, openings by DP",
+      "rebuild": "Halfar's genBt plan 4 SELECTION PLAN",
+      "checked": "exact twice: an (n-2)!-group streaming checker over the whole word, and Halfar's own core check on a GPU",
+      "found": "2026-11-10"
+    }
+  ],
+  "notes": {
+    "sha256": "SHA-256 of the word in its alphabet, no trailing newline",
+    "plan_sha256": "SHA-256 of a plan's lines with blank and # comment lines removed, as Halfar compares plans",
+    "word_sha256": "SHA-256 of the word a plan rebuilds to, in word_alphabet, no trailing newline"
   }
- ],
- "notes": {
-  "sha256": "SHA-256 of the word in its alphabet, no trailing newline",
-  "plan_sha256": "SHA-256 of a plan's lines with blank and # comment lines removed, as Halfar compares plans",
-  "word_sha256": "SHA-256 of the word a plan rebuilds to, in word_alphabet, no trailing newline"
- }
 }
