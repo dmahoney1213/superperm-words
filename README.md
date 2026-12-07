@@ -7,7 +7,7 @@ Status as of 2026-12-06.
 | n | my best | status | files |
 |---|---|---|---|
 | 9 | 408,700 | not posted: two below W-0202 (408,702), found after [W-0206](https://superpermutations.com/w/W-0206) (408,698); it replaces my seven 408,717s | `n9/408700.detour` |
-| 12 | 522,735,870 | tentative record (2 below my [Almanac W-0284](https://superpermutations.com/w/W-0284), 522,735,872); before it my W-0264 (886), W-0262 (895), W-0252 (932), W-0236 (989), W-0234 (002) | `n12/522735870.detour` |
+| 12 | 522,735,869 | tentative record (3 below my [Almanac W-0284](https://superpermutations.com/w/W-0284), 522,735,872); before it my W-0264 (886), W-0262 (895), W-0252 (932), W-0236 (989), W-0234 (002) | `n12/522735869.detour` |
 | 13 | 6,747,801,734 | previous record | `n13/6747801734.detour` |
 | 14 | 93,904,804,289 | previous record | `n14/93904804289.detour` |
 | 15 | 1,401,325,411,389 | previous record (beaten by Halfar's 1,401,312,498,364, [Dec 4](https://github.com/jhalfar/superpermutations/tree/ba0feed/words/n15)) | `n15/1401325411389.uplan.xz` |

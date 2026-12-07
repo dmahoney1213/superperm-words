@@ -16,16 +16,16 @@
   },
   {
    "n": 12,
-   "length": 522735870,
-   "file": "n12/522735870.detour",
+   "length": 522735869,
+   "file": "n12/522735869.detour",
    "format": "detour",
    "alphabet": "0123456789AB",
-   "sha256": "7a9fbf370abd4ee5cd5b61b0f713993f9793939db33bbd2504e5cebea13d2ef5",
+   "sha256": "e82e2f7a3b0e36c8b781129718326cd862e842999f1f5adb53c53cb012dc7824",
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
    "found": "2026-12-06",
-   "method": "Halfar's W-0266 (522,735,884) on a base of its own trails (tools.ownbase, #225), then Halfar's segins_ils: kicks up to 4 letters gave 522,735,883 (a different class from Echols's W-0271), kicks up to 5 letters went on to 522,735,870.",
+   "method": "Halfar's W-0266 (522,735,884) on a base of its own trails (tools.ownbase, #225), then Halfar's segins_ils: kicks up to 4 letters gave 522,735,883 (a different class from Echols's W-0271), kicks up to 5 letters went on to 522,735,869.",
    "record": "https://superpermutations.com/w/W-0284",
-   "status": "tentative record (checked here, not posted): 2 below my W-0284 (522,735,872, the current record)",
+   "status": "tentative record (checked here, not posted): 3 below my W-0284 (522,735,872, the current record)",
    "posted": "Almanac W-0284, 2026-12-06 18:16 UTC"
   },
   {
