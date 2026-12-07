@@ -24,9 +24,9 @@
    "checked": "exact: every one of the 479,001,600 permutations found (bin/check_big --deletions: no deletable letter)",
    "found": "2026-12-06",
    "method": "Halfar's W-0266 (522,735,884) on a base of its own trails (tools.ownbase, #225), then Halfar's segins_ils: kicks up to 4 letters gave 522,735,883 (a different class from Echols's W-0271), kicks up to 5 letters went on to 522,735,867.",
-   "record": "https://superpermutations.com/w/W-0284",
-   "status": "tentative record (checked here, not posted): 3 below my W-0285 (522,735,870, the current record)",
-   "posted": "Almanac W-0284, 2026-12-06 18:16 UTC"
+   "record": "https://superpermutations.com/w/W-0286",
+   "status": "current record (Almanac W-0286)",
+   "posted": "Almanac W-0286, 2026-12-07 04:00 UTC"
   },
   {
    "n": 13,
