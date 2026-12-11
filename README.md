@@ -2,10 +2,11 @@
 
 My shortest superpermutations, from my own searches. Where I have several words at my best length that are distinct from every published word, all of them are here.
 
-Status as of 2026-12-06.
+Status as of 2026-12-11.
 
 | n | my best | status | files |
 |---|---|---|---|
+| 8 | 46,173 | ties the current record ([Almanac W-0078](https://superpermutations.com/w/W-0078)): six canonical classes distinct from every published 46,173 (W-0078, W-0080, W-0277) | `n8/46173-a.detour` ... `n8/46173-f.detour` |
 | 9 | 408,700 | not posted: two below W-0202 (408,702), found after [W-0206](https://superpermutations.com/w/W-0206) (408,698); it replaces my seven 408,717s | `n9/408700.detour` |
 | 12 | 522,735,867 | current record ([Almanac W-0286](https://superpermutations.com/w/W-0286)); before it my W-0285 (870), W-0284 (872), W-0264 (886), W-0262 (895), W-0252 (932), W-0236 (989), W-0234 (002) | `n12/522735867.detour` |
 | 13 | 6,747,801,734 | previous record | `n13/6747801734.detour` |
